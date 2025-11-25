@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Allotment__c</fullName>
+    <defaultValue>0</defaultValue>
+    <description>Total allotment sum from related OpportunityLineItems</description>
+    <externalId>false</externalId>
+    <inlineHelpText>This field displays the total allotment value from all associated OpportunityLineItems</inlineHelpText>
+    <label>Allotment</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Number</type>
+</CustomField>
